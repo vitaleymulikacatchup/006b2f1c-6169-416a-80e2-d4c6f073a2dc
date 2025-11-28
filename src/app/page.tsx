@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleMinimal from '@/components/navbar/NavbarStyleMinimal';
@@ -9,7 +9,7 @@ import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCar
 import TeamCardThree from '@/components/sections/team/TeamCardThree';
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
-import { Heart, Chef, Users, Utensils, Star, Mail } from "lucide-react";
+import { Heart, ChefHat, Users, Utensils, Star, Mail } from "lucide-react";
 
 export default function TrattoriaPage() {
   const handleReservation = (data: Record<string, string>) => {
@@ -83,7 +83,7 @@ export default function TrattoriaPage() {
             {
               title: "Authentic Recipes",
               description: "Traditional dishes prepared using century-old family recipes from various regions of Italy",
-              icon: Chef
+              icon: ChefHat
             },
             {
               title: "Premium Ingredients",
@@ -115,7 +115,7 @@ export default function TrattoriaPage() {
             {
               title: "Handmade Pasta",
               description: "Fresh egg pasta made daily in our kitchen using traditional techniques and premium durum wheat",
-              icon: Chef
+              icon: ChefHat
             },
             {
               title: "Wood-Fired Risotto",
